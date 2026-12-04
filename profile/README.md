@@ -1,13 +1,13 @@
 
 <div align="center">
 
-# 🌐 Communicore
+# 🌐 Comuniway
 
 ### Connect. Discuss. Discover.
 
 **An open-source platform for meaningful conversations, knowledge sharing, and community building.**
 
-[Website](https://comunicore.mooo.com/) • [Source Code](https://github.com/Comunicore/comunicore) • [Contribute](https://github.com/Comunicore/comunicore/blob/main/CONTRIBUTING.md)
+[Website](https://comuniway.com) • [Source Code](https://github.com/Comuniway/comunicore) • [Contribute](https://github.com/Comuniway/comunicore/blob/main/CONTRIBUTING.md)
 
 ![Status](https://img.shields.io/badge/Status-In_Development-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
@@ -17,11 +17,11 @@
 
 ---
 
-## 🚀 About Communicore
+## 🚀 About Comuniway
 
-Communicore is a community-driven platform designed to bring people together through discussions, shared knowledge, and collaboration.
+Comuniway is an open-source, community-driven platform designed to bring people together through meaningful discussions, shared knowledge, and collaboration.
 
-Starting as a modern discussion forum, our long-term vision is to build a social platform where communities can grow, connect, and share ideas.
+Starting as a modern discussion forum, our long-term vision is to build a comprehensive social platform where people can connect, communities can grow, and ideas can evolve.
 
 The project is currently under active development.
 
@@ -46,33 +46,34 @@ The project is currently under active development.
 
 ## 🧭 Our Vision
 
-We're building Communicore step by step.
+We're building Comuniway step by step, with a focus on creating an open, accessible, and community-oriented social platform.
 
 Our direction includes:
 
 - Improving community discussions
 - Creating richer social interactions
 - Expanding user personalization
-- Building tools for community management
+- Building advanced community management tools
 - Making knowledge sharing more accessible
+- Creating a secure and privacy-conscious environment
 
 ## 🤝 Join the Development
 
-Communicore welcomes developers and contributors.
+Comuniway welcomes developers, designers, testers, and open-source contributors.
 
 Whether you're interested in frontend, backend, UI/UX, testing, or documentation, your contributions are welcome.
 
 **Get involved:**
 
-[Explore Repository](https://github.com/Comunicore/comunicore)
-
-[Browse Issues](https://github.com/Comunicore/comunicore/issues)
-
-[Contribution Guidelines](https://github.com/Comunicore/comunicore/blob/main/CONTRIBUTING.md)
+- [Explore Repository](https://github.com/Comuniway/comunicore)
+- [Browse Issues](https://github.com/Comuniway/comunicore/issues)
+- [Contribution Guidelines](https://github.com/Comuniway/comunicore/blob/main/CONTRIBUTING.md)
 
 ## 📬 Contact
 
-For questions and collaboration:
+For questions, suggestions, and collaboration:
+
+**Website:** [comuniway.com](https://comuniway.com)
 
 **Email:** comunicore@yandex.com
 
@@ -80,9 +81,8 @@ For questions and collaboration:
 
 <div align="center">
 
-**Built with passion by the Communicore team.**
+**Built by the Comuniway team. Powered by the community.**
 
 ⭐ Star our repository to support the project!
 
 </div>
-  
